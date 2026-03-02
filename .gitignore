@@ -1,0 +1,33 @@
+# ── Frontend ──────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# ── Backend ───────────────────────────────────────────────
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+backend/reports/*.pdf
+backend/reports/*.docx
+backend/reports/*.txt
+backend/nltk_data/
+backend/.venv/
+backend/venv/
+
+# ML Models (large, downloaded on deploy)
+*.bin
+*.pt
+*.safetensors
+
+# Temp deploy artifacts
+hf_deploy_temp/
+hf_deploy_temp2/
+
+# IDE + OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
